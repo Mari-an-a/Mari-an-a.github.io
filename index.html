@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariana Perez | Honors Portfolio</title>
+<style>
+  :root {
+    --snow: #f3f7fa;
+    --icing: #ffffff;
+    --ginger: #4a2c1a;
+    --ginger-soft: #7a5a47;
+    --cranberry: #b3263e;
+    --cranberry-dark: #8f1d31;
+    --pine: #1f5a45;
+    --line: #d9e3ea;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--snow);
+    color: var(--ginger);
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.65;
+  }
+
+  h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  /* Header with an icing drip edge */
+  header {
+    background: var(--ginger);
+    color: var(--icing);
+    padding: 4rem 1.5rem 5.5rem;
+    position: relative;
+  }
+
+  header::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 34px;
+    background:
+      radial-gradient(circle at 20px 0, var(--snow) 19px, transparent 20px) 0 0 / 40px 34px repeat-x,
+      radial-gradient(circle at 20px 0, var(--icing) 0, var(--icing) 0, transparent 0);
+    background-color: transparent;
+  }
+
+  .wrap {
+    max-width: 44rem;
+    margin: 0 auto;
+  }
+
+  header h1 {
+    font-size: clamp(2.4rem, 7vw, 3.8rem);
+    letter-spacing: 0.01em;
+  }
+
+  header p {
+    margin: 1rem 0 0;
+    max-width: 36rem;
+    color: #f1e4da;
+  }
+
+  nav {
+    margin-top: 1.75rem;
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    color: var(--icing);
+    text-decoration: none;
+    border: 2px solid var(--icing);
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+
+  nav a:hover,
+  nav a:focus-visible {
+    background: var(--icing);
+    color: var(--ginger);
+  }
+
+  main {
+    padding: 2.5rem 1.5rem 3rem;
+  }
+
+  section {
+    margin-bottom: 3.5rem;
+  }
+
+  section h2 {
+    font-size: 1.9rem;
+    margin-bottom: 1rem;
+    color: var(--cranberry-dark);
+  }
+
+  .final {
+    background: var(--icing);
+    border: 2px solid var(--cranberry);
+    border-radius: 14px;
+    padding: 1.75rem;
+  }
+
+  .final h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .final p { margin: 0 0 1rem; }
+  .final p:last-child { margin-bottom: 0; }
+
+  .skills {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+    gap: 0.75rem;
+  }
+
+  .skills li {
+    background: var(--snow);
+    border-left: 5px solid var(--pine);
+    padding: 0.6rem 0.9rem;
+    border-radius: 0 8px 8px 0;
+    font-weight: 600;
+  }
+
+  .work {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .work li {
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .work li:last-child {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .work h3 {
+    font-size: 1.25rem;
+  }
+
+  .work a {
+    color: var(--pine);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+  }
+
+  .work a:hover { color: var(--cranberry); }
+
+  .work p {
+    margin: 0.35rem 0 0;
+    color: var(--ginger-soft);
+  }
+
+  a:focus-visible {
+    outline: 3px solid var(--cranberry);
+    outline-offset: 3px;
+  }
+
+  footer {
+    background: var(--pine);
+    color: #e6f1ec;
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  @media (max-width: 480px) {
+    header { padding-top: 3rem; }
+    .final { padding: 1.25rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Mariana Perez</h1>
+    <p>I am a student from UCR and I'm a CMDB major. This page contains projects that I worked on for my Honors class.</p>
+    <nav aria-label="Page sections">
+      <a href="#final-project">Final Project</a>
+      <a href="#weekly-work">Weekly Work</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section id="final-project">
+      <h2>Final Project</h2>
+      <div class="final">
+        <h3>Gingerbread House</h3>
+        <p>A gingerbread house that incorporates 3D laser skills and 3D printing.</p>
+        <ul class="skills">
+          <li>Laser cutting and engraving</li>
+          <li>3D printing</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="weekly-work">
+      <h2>Weekly Work</h2>
+      <ul class="work">
+        <li>
+          <h3><a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-3-3d-printing-mari-an-a.git">Flower 3D Printing</a></h3>
+          <p>With the help of Fusion, I created a flower.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-6-creative-code-ass-mari-an-a.git">Find the Cat (Bitsy Game)</a></h3>
+          <p>Through Bitsy I created a game, where you undergo a series of obstacles in order to find the cat.</p>
+        </li>
+      </ul>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <p>Mariana Perez, UCR Honors</p>
+</footer>
+
+</body>
+</html>
