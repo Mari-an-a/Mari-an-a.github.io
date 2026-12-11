@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mariana Perez | Portfolio</title>
+  <style>
+    :root {
+      --cream: #fdf6ec;
+      --gingerbread: #a0522d;
+      --gingerbread-dark: #6e3a1e;
+      --frosting: #ffffff;
+      --berry: #c0392b;
+      --pine: #2e6b4f;
+      --text: #3b2a20;
+      --muted: #7a6455;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--gingerbread-dark), var(--gingerbread));
+      color: var(--frosting);
+      text-align: center;
+      padding: 4rem 1.5rem 3.5rem;
+      border-bottom: 6px dashed var(--frosting);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.4rem;
+    }
+
+    header p.tagline {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      font-style: italic;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 3rem;
+    }
+
+    section {
+      background: var(--frosting);
+      border-radius: 14px;
+      padding: 2rem 2rem 1.75rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 14px rgba(110, 58, 30, 0.12);
+      border-top: 5px solid var(--gingerbread);
+    }
+
+    section h2 {
+      color: var(--gingerbread-dark);
+      font-size: 1.7rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .project-list {
+      list-style: none;
+    }
+
+    .project-list li {
+      padding: 1rem 0;
+      border-bottom: 1px solid #efe3d3;
+    }
+
+    .project-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .project-list h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.2rem;
+    }
+
+    a {
+      color: var(--berry);
+      font-weight: bold;
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+      transition: border-color 0.2s;
+    }
+
+    a:hover,
+    a:focus {
+      border-bottom-color: var(--berry);
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1rem;
+    }
+
+    .skills span {
+      background: var(--pine);
+      color: var(--frosting);
+      padding: 0.3rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.2rem; }
+      section { padding: 1.5rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mariana Perez</h1>
+    <p class="tagline">UCR &bull; CMDB Major &bull; Honors Class Portfolio</p>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a student from UCR and I'm a CMDB major. This page contains
+        projects that I worked on for my Honors class.
+      </p>
+    </section>
+
+    <section id="final-project">
+      <h2>Final Project</h2>
+      <h3>Gingerbread House</h3>
+      <p>
+        A gingerbread house that incorporates 3-D laser skills and 3-D printing.
+      </p>
+      <p style="margin-top: 0.75rem;">
+        <a href="https://drive.google.com/drive/u/0/home" target="_blank" rel="noopener">View the Final Project</a>
+      </p>
+      <div class="skills">
+        <span>Laser Cutting</span>
+        <span>3D Printing</span>
+        <span>Design</span>
+      </div>
+    </section>
+
+    <section id="weekly-work">
+      <h2>Weekly Work</h2>
+      <ul class="project-list">
+        <li>
+          <h3>
+            <a href="https://docs.google.com/document/d/1-QktLdhVyDopbHRQC5SqZRXz7yyEuxWLwKPb8L0dVmw/edit?tab=t.0" target="_blank" rel="noopener">Flower 3D Printing</a>
+          </h3>
+          <p>With the help of Fusion, I created a flower.</p>
+        </li>
+        <li>
+          <h3>
+            <a href="https://make.bitsy.org/" target="_blank" rel="noopener">Find the Cat (Bitsy Game)</a>
+          </h3>
+          <p>Through Bitsy I created a game, where you undergo a series of obstacles in order to find the cat.</p>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; 2026 Mariana Perez
+  </footer>
+
+</body>
+</html>
