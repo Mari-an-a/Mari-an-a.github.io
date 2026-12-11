@@ -38,6 +38,7 @@ One of the key moments of this phase was the calculation of the accurate dimensi
 met our expectations and we were pleased with the result. However, there were some issues, which we did not anticipate. First of all, when assembling our gingerbread house, we understood that the dimensions of the roof 
 are not compatible with the 3D-printed icicles. In addition, one of the issues appeared while using the laser cutter, because at some moment the machine began burning. However, the pieces, which we have already created, remained intact, 
 so we could continue our work without any problems.If I had the opportunity to continue developing my project, I would pay more attention to the measurements of each component as well as adding more decorations. 
+
 ---
 
 ## 4. Meaning
@@ -47,6 +48,7 @@ The significance of this project to me lies in the opportunity to work together 
 we believed that this would offer us an opportunity to be creative by building a decorative house. What I mean by this is that, the aim here was not to come up with something practical but 
 rather something that is beautiful, thereby indicating the level of creativity and the fact that we all enjoyed the holiday Christmas. In this case, each team member got the opportunity to contribute 
 ideas regarding the house design.I hope that everyone will appreciate the creativity, teamwork, and time that we used to make this project.
+
 ---
 
 ## 5. AI Use
